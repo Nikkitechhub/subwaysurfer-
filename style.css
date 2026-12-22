@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: #111;
+}
+
+canvas {
+    display: block;
+}
+
+#menu {
+    position: absolute;
+    z-index: 5;
+    top: 35%;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+
+#menu h1 {
+    font-size: 38px;
+    color: #00ffcc;
+    text-shadow: 3px 3px 10px black;
+}
+
+button {
+    padding: 14px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 12px;
+    background: #ffcc00;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.9);
+}
+
+#score, #coins {
+    position: absolute;
+    top: 15px;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    z-index: 3;
+}
+
+#score {
+    left: 15px;
+}
+
+#coins {
+    right: 15px;
+}
+
+#gameOver {
+    display: none;
+    position: absolute;
+    top: 35%;
+    width: 100%;
+    text-align: center;
+    color: white;
+    z-index: 5;
+}
+
+#gameOver h1 {
+    color: red;
+    font-size: 45px;
+}
+
+#controls {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+    z-index: 4;
+}
+
+#controls button {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
